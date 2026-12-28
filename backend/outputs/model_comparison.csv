@@ -1,0 +1,4 @@
+model,mae,mse,rmse,r2,best_parameters
+Random Forest,4.188647882103093,74.4302898505068,8.627299105195483,0.9246337889125924,"{'max_depth': 12, 'min_samples_leaf': 2, 'n_estimators': 80}"
+Decision Tree,4.510571892978578,87.93572954704841,9.377405267292675,0.9109585255078392,"{'max_depth': 8, 'min_samples_leaf': 5}"
+SVR,5.631558469346108,117.55934920444993,10.842478923403537,0.8809624046173118,"{'model__C': 10, 'model__epsilon': 0.1, 'model__kernel': 'rbf'}"
